@@ -1,4 +1,4 @@
-name: CI (static validation)
+name: CI (GitHub-hosted) — Static Validation
 on:
   push:
     branches: [main]
